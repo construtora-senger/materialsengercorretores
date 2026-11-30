@@ -2254,7 +2254,7 @@ const EMPREENDIMENTOS = [
       { quadra: "155", numero: "4", rua: "Jatobá", area: 270, preco: 75500 },
       { quadra: "155", numero: "5", rua: "Jatobá", area: 270, preco: 75500 },
       { quadra: "155", numero: "6", rua: "Jatobá", area: 270, preco: 75500 },
-      { quadra: "155", numero: "7", rua: "Jatobá", area: 270, status: "vendido" },
+      { quadra: "155", numero: "7", rua: "Jatobá", area: 270, preco: 75500 },
       { quadra: "155", numero: "8", rua: "Jatobá", area: 270, preco: 75500 },
       { quadra: "155", numero: "9", rua: "Jatobá", area: 270, preco: 75500 },
       { quadra: "155", numero: "12", rua: "Jatobá", area: 270, preco: 75500 },
