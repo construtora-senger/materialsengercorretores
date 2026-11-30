@@ -3315,7 +3315,13 @@
     : `*${item.emp.nome} — ${itemLabel(item)}*`);
 
   // A localizacao ja traz a cidade; usa-la evita repetir "Carazinho" no titulo.
-  const ondeFica = (item) => (item.emp.id === "outros" ? item.local : item.emp.localizacao) || cidadeDe(item.emp);
+  // v520 — o "localizacao" virou o texto do "Sobre" no painel (v459); quando ele
+  // e um texto de varias linhas (o do Nova Vila Rica III), nao e endereco: a
+  // mensagem usa so a cidade, para nao crescer ate o "Ler mais" do WhatsApp.
+  const ondeFica = (item) => {
+    const local = item.emp.id === "outros" ? item.local : item.emp.localizacao;
+    return (local && !String(local).includes("\n") ? local : "") || cidadeDe(item.emp);
+  };
 
   function itemBullets(item) {
     const bullets = [];
@@ -3341,10 +3347,10 @@
     if (item.local && item.emp.id !== "outros") bullets.push(item.local);
     if (item.description) bullets.push(semPonto(item.description));
 
-    // Diferenciais marcados com naMensagem: false descrevem outras unidades do predio.
-    (item.emp.diferenciais || [])
-      .filter((d) => d.naMensagem !== false)
-      .forEach((d) => bullets.push(semPonto(d.desc)));
+    // v520 — os diferenciais do predio (lazer, hall, piscinas...) sairam da mensagem
+    // da unidade. Com eles o texto passava de ~700 caracteres, o WhatsApp escondia o
+    // fim atras do "Ler mais" e o link aparecia cortado (".../materia"): quem tocava
+    // nele caia numa pagina de erro. Eles continuam na pagina que o link abre.
     return bullets;
   }
 

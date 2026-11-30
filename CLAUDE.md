@@ -36,6 +36,24 @@ que **já demonstrou interesse**. Daí decorre tudo:
 - modo corretor = eficiência. Modo cliente = clareza, confiança e informação.
   Não é a mesma interface servindo aos dois.
 
+## A mensagem da unidade cabe antes do "Ler mais" do WhatsApp (v520)
+
+O dono, com o print do 504 do Renaissance (30/11/2026): o link só abria
+depois de tocar em "Ler mais" — tocando antes, abria `.../materia` e dava 404.
+A mensagem tinha 810 caracteres e o link começava no 721; o WhatsApp mostra só
+o começo e o link saía cortado. Ordem dele: *"resolva aí, só me apresenta a
+solução"*.
+
+- **Os diferenciais do prédio saíram da mensagem da unidade** (`itemBullets`):
+  quadra, piscinas, fitness, salão, hall… Eles continuam na página que o link
+  abre. A mensagem do empreendimento e a da seleção não mudaram.
+- **Localização de várias linhas não vai à mensagem** (`ondeFica`): o
+  `localizacao` do Nova Vila Rica III é o texto inteiro do "Sobre" (v459); a
+  mensagem usa só a cidade.
+- Medido nas 183 unidades à venda: o link começa no máximo no caractere ~552
+  (Outros Imóveis); o 504 ficou com 457 caracteres. **Não acrescente linha à
+  mensagem da unidade sem medir de novo.**
+
 ## Quality 802A: "Financiamento bancário", sem o "Entrada +" (v485)
 
 Ordem do dono (02/11/2026), com o print da mensagem do 802A: *"retire a
