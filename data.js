@@ -2118,6 +2118,7 @@ const EMPREENDIMENTOS = [
       { src: "assets/nova-vila-rica-iii/galeria/mvplyijg-04-nvriii-logo-colorida-4.jpg", legenda: "04 NVRIII Logo Colorida" },
       { src: "assets/nova-vila-rica-iii/galeria/mvplyijg-05-nvriii-logo-colorida-5.jpg", legenda: "05 NVRIII Logo Colorida" },
       { src: "assets/nova-vila-rica-iii/galeria/mvplyijg-03-nvriii-logo-colorida-3.jpg", legenda: "03 NVRIII Logo Colorida" },
+      { src: "assets/nova-vila-rica-iii/galeria/mx397n0j-muohvgmk-design-sem-nome-pdf.png", legenda: "Muohvgmk design sem nome.pdf" },
     ],
     // Mapa do loteamento (foto aerea com a planta por cima). Cada lote tem a
     // posicao do numero dele no mapa, em fracao da imagem (x da esquerda, y do
