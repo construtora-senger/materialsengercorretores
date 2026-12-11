@@ -603,7 +603,7 @@ const EMPREENDIMENTOS = [
         garagem: "1 box simples",
         unidades: [
           { apto: "401", status: "vendido", tags: ["Casa suspensa"], areaUnit: "215 m² global · 169 m² privativo" },
-          { apto: "402", preco: 857700, status: "disponivel", tags: ["Casa suspensa"], areaUnit: "173 m² global · 133 m² privativo" },
+          { apto: "402", preco: 857700, status: "vendido", tags: ["Casa suspensa"], areaUnit: "173 m² global · 133 m² privativo" },
           { apto: "501", status: "vendido" },
           { apto: "502", preco: 807200, status: "disponivel" },
           { apto: "601", status: "vendido" },
