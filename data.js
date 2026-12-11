@@ -1939,7 +1939,7 @@ const EMPREENDIMENTOS = [
         unidades: [
           { apto: "201A", preco: 555000, status: "disponivel" },
           { apto: "301A", status: "vendido" },
-          { apto: "401A", preco: 585200, status: "disponivel", tags: ["Semimobiliado"] },
+          { apto: "401A", preco: 585200, status: "vendido", tags: ["Semimobiliado"] },
           { apto: "601A", preco: 595300, status: "disponivel", tags: ["Semimobiliado"] },
           { apto: "701A", preco: 595300, status: "disponivel" },
         ],

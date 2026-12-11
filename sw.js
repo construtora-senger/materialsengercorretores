@@ -1,5 +1,5 @@
-const CACHE = "senger-portfolio-v522-20261211-painel";
-const CORE = ["./", "./index.html", "./styles.css?v=522", "./data.js?v=522", "./app.js?v=522", "./manifest.json"];
+const CACHE = "senger-portfolio-v523-20261211-painel";
+const CORE = ["./", "./index.html", "./styles.css?v=523", "./data.js?v=523", "./app.js?v=523", "./manifest.json"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
