@@ -2451,7 +2451,7 @@ const EMPREENDIMENTOS = [
         descricao:
           "Altos da Princesa com Vila Rica, a uma quadra da Siqueira Campos, perto do posto de combustível. Fundos e uma das laterais já com muro. Rua do Carmo, 13m x 33m.",
         area: "429 m²",
-        status: "disponivel",
+        status: "vendido",
       },
     ],
     grupos: [],
